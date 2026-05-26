@@ -1,7 +1,5 @@
 import os
 import sys
-import tempfile
-import time
 import pandas as pd
 import streamlit as st
 from streamlit_option_menu import option_menu
@@ -10,7 +8,6 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE_DIR)
 
 from modules.rag_engine import RAGEngine
-from modules.doc_loader import DocumentLoader
 from config.config import (
     UPLOADED_DOCS_PATH,
     SAMPLE_DOCS_PATH,

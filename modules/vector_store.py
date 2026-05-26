@@ -10,7 +10,6 @@ from config.config import (
     VECTOR_DB_PATH,
     EMBEDDING_MODEL_NAME,
     EMBEDDING_MODEL_PATH,
-    EMBEDDING_MODEL_NAME,
 )
 
 

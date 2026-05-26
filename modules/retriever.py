@@ -1,4 +1,4 @@
-from typing import List, Tuple, Optional
+from typing import List, Optional
 from dataclasses import dataclass
 from langchain_core.documents import Document
 from modules.vector_store import VectorStore

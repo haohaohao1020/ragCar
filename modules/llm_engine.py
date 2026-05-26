@@ -1,5 +1,5 @@
 import os
-from typing import Optional, Generator
+from typing import Optional, Generator, Any
 from langchain_core.language_models import BaseLLM
 from langchain_core.callbacks import CallbackManagerForLLMRun
 from langchain_core.outputs import LLMResult, Generation
@@ -25,9 +25,9 @@ class LocalLLM(BaseLLM):
     temperature: float = Field(default=LLM_TEMPERATURE)
     max_tokens: int = Field(default=LLM_MAX_TOKENS)
     top_p: float = Field(default=LLM_TOP_P)
-    model: Optional[AutoModelForCausalLM] = None
-    tokenizer: Optional[AutoTokenizer] = None
-    pipe: Optional[pipeline] = None
+    model: Any = None
+    tokenizer: Any = None
+    pipe: Any = None
 
     class Config:
         arbitrary_types_allowed = True

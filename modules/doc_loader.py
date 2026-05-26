@@ -62,8 +62,9 @@ class DocumentLoader:
 
     def clean_text(self, text: str) -> str:
         text = text.replace("\u3000", " ")
-        text = re.sub(r"[^\u4e00-\u9fa5a-zA-Z0-9，。！？、；：""''（）《》\s]", "", text)
-        text = re.sub(r"\s+", " ", text)
+        keep_chars = '\u4e00-\u9fa5a-zA-Z0-9\uff0c\u3002\uff01\uff1f\u3001\uff1b\uff1a\u201c\u201d\u2018\u2019\uff08\uff09\u300a\u300b'
+        text = re.sub(r'[^' + keep_chars + r'\s]', '', text)
+        text = re.sub(r'\s+', ' ', text)
         text = text.strip()
         return text
 
