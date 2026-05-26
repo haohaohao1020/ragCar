@@ -1,0 +1,72 @@
+# ==========================================
+# Python 通用忽略
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 依赖安装缓存
+pip-wheel-metadata/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# 模型 / 向量库 / 大文件（RAG 项目必备）
+# ==========================================
+models/          # 本地模型，绝对不上传
+vector_db/       # FAISS 向量库
+knowledge/       # 本地知识库文档
+*.bin
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*. safetensors
+
+# ==========================================
+# 编辑器 / IDE 缓存
+# ==========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# 系统文件（Windows）
+# ==========================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# 日志 / 临时文件
+# ==========================================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
